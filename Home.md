@@ -4,7 +4,7 @@ Welcome to the Indian-Railways-Formal wiki!
  As of now, only Station Codes are retrieved, but entire information can be easily fetched by parsing accordingly.
 
 ## Requirements
-The url provided supports "POST" method rather than the get and the
+The url provided supports "POST" method rather than the "GET" method and the
  form to be submitted has to have the Source and the destination filled in. 
 Initially, Requests library was tried, but it was more cumbersome to get the exact results. 
 Selenium was also tried but errors start to crept in at the very beginning itself. 
@@ -23,13 +23,15 @@ So **RoboBrowser** and **BeautifulSoup** to rescue. **RoboBrowser** has further 
 The Objective of retrieving the results has met.  
 
 ## Comments
-> Suggestions and improvements will be done after the meeting!!
+> Retrieving the Intermediate Stations as well
 
 ## Next Objective
-> Next Objective will be decided after the meeting!!
+> Optimum number of Queries for Shortest Path
+> Create a Database which includes the Intermediate Stations as well 
 
 ## Remarks
-> Value to the project will be added after the meeting!!
+> Try using Selenium to enable clicking action (But Selenium is very Slow)
+> Think of better structure for the Database Design
  
 
 
