@@ -13,7 +13,27 @@ Now the another problem(which is in fact the CORE work of this week) is: "How to
 
 In order to make Selenium to make faster, PhantomJS was used, which helps in bypassing the opening of the FireFox, or any other Browser. As of now to experiment, "SPACE OF STOPS" topology is being used to make the work done. And also to divide the work in chunks and then assemble the results, Pickle library of python is used to store the data structure for the part of the work done, which helps to schedule work accordingly
 
-.....Still, there is A Lot more to Say, have to edit more content....
+## Experimenting with Space Of Stops
+Firstly, Space of Stops is a network topology where two stations are connected if a train if they are consecutive or neighbours to each other and at least one train should pass through them. Say Amaravati Express, which starts at Vascodagama and the next stop is Madgaon, for this, vasco and Madgaon are considered as vertices with an edge between them. 
 
+From this topology, all[DISTINCT] the edges are taken, and that is used as the final list of stations which will be worked upon.(refer qw2.txt file for these edges)
 
-   
+## Working with selenium
+All the final edges, obtained from the previous step, are used to find the Shortest paths using the URL provided. The Resultant HTML page is saved with a file name [following this model] SOURCE;DESTINATION.html. This step is done in order to save the work done, and also as the direct retrieval from the website takes a lot of time.
+For every edge, one html page is generated[refer the FormalWork folder for the html pages][see 1Work.py file to go through the program written for this]
+
+## Using Beautiful Soup
+Beautiful Soup is used to extract the required information [As of now, only Station codes and the intermediary distance is extracted]. The main information that is needed is stored more priorly is the station codes and the intermediate distance for every edge. A Data Structure has been designed in order to store the entire information, extracted and to construct a graph from it.
+
+## Using the Data structure
+The Data Structure is designed as described below
+Dictionary of Dictionaries, where the keys will be the Station Codes. The model can be best described as
+
+{SOURCE1 : {DESTINATION1 : DISTANCE1, DESTINATION2: DISTANCE2, DESTINATION3: DISTANCE3 ...}, SOURCE2:{DESTINATION1 : DISTANCE1 ...} ... }
+
+The Entire data structure is pickled, so that the entire elaborate and long process to get that Data Structure
+is no longer required.[Refer createDict.py to view the code and pickledDict.p to get the data structure]
+
+## Working with Dijkstra Algorithm
+Dijkstra Algorithm is used to get the Shortest path needed. 
+  
