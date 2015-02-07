@@ -35,5 +35,14 @@ The Entire data structure is pickled, so that the entire elaborate and long proc
 is no longer required.[Refer createDict.py to view the code and pickledDict.p to get the data structure]
 
 ## Working with Dijkstra Algorithm
-Dijkstra Algorithm is used to get the Shortest path needed. 
+Dijkstra Algorithm is used to get the Shortest path needed. The Data Structure described above was used to design the whole graph and the Dijkstra's algorithm is used to get the Work Done!!!
+
+## Problems Faced
+1) The site is not working now... This is the biggest problem, though I have saved all the required pages, it is difficult to progress without the site working.
+2) To maintain the database, I couldn't figure out, what schema to be used, as there are a lot of stations, nearly 10000 stations and storing entire information would lead to 1000C2 rows, which is indeed a large database and time required to fetch that data is very great. 
+3)The Best way, I could think of is this, though I believe there are other ways to do better.[suggestions required]
+
+
+
+
   
