@@ -39,7 +39,7 @@ Dijkstra Algorithm is used to get the Shortest path needed. The Data Structure d
 
 ## Problems Faced
 > 1) The site is not working now... This is the biggest problem, though I have saved all the required pages, it is difficult to progress without the site working.
- 2) To maintain the database, I couldn't figure out, what schema to be used, as there are a lot of stations,         nearly 10000 stations and storing entire information would lead to 1000C2 rows, which is indeed a large     database and time required to fetch that data is very great. 
+ 2) To maintain the database, I couldn't figure out, what schema to be used, as there are a lot of stations,         nearly 10000 stations and storing entire information would lead to 10000C2 rows, which is indeed a large     database and time required to fetch that data is very great. 
 3)The Best way, I could think of is this, though I believe there are other ways to do better.[suggestions    required]
 
 ## Accomplishment
@@ -48,14 +48,15 @@ Dijkstra Algorithm is used to get the Shortest path needed. The Data Structure d
 
 
 ## Comments
-> After the next [10/2/2015] Meeting 
+> Work done till now is good. It is covering all the major stations and the network is working fine
 
 ## Next Objective
-> After the next [10/2/2015] Meeting 
+> Compare the Space Of Stops nodes with that of the nodes in the network
+Compare the Shortest distances from the formal and the informal project 
 
 
 ## Remarks
-> After the next [10/2/2015] Meeting 
+> Review the Kurant Research paper again
 
 
 
