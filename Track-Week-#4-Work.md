@@ -17,15 +17,18 @@ Since, it was restricted that number of the edges in both physical and the logic
 As instructed in the paper, Logical Graph is constructed, based on the timetables, obtained during the Informal project. Those time-tables are processed in order to from a Logical Graph. The weights of such Graph is the number of trains passing between those two stations.
 
 ## Statistical Data
-The Total Number of Trains 2010.
-The Number of nodes are 8458.
-The total number of Edges in the Physical Graph are 8847.
-The number of Edges in the Logical Graph is 5683.
-The Diameter of the Physical Graph is 585.
+* The Total Number of Trains 2010.
+* The Number of nodes are 8458.
+* The total number of Edges in the Physical Graph are 8847.
+* The number of Edges in the Logical Graph is 5683.
+* The Diameter of the Physical Graph is 585.
 
 ## Problem with the Connectivity
 As, there are different divisions in the railways, the physical Graph, thus obtained, is not a connected component as a whole, but has a very few(5 I remember) connected Components. Work has done to make them a connected Component as a whole
 
 ## Computed
-Real Load
-Node Degree
+* Real Load
+* Node Degree
+
+## Small Pending Work
+A small work is pending, but important, though work has done in implementation details, it is making the computer hang, as there are 8500 nodes as of now, and all pairs shortest path is n-cube algorithm and it is taking a lot of time. But will be done taking suggestions after the next meeting.
