@@ -32,3 +32,9 @@ As, there are different divisions in the railways, the physical Graph, thus obta
 
 ## Small Pending Work
 A small work is pending, but important, though work has done in implementation details, it is making the computer hang, as there are 8500 nodes as of now, and all pairs shortest path is n-cube algorithm and it is taking a lot of time. But will be done taking suggestions after the next meeting.
+
+## Comments
+After next meeting!!!
+
+## Suggestions
+After next meeting!!!
